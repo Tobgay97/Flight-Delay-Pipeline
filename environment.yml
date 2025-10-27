@@ -1,0 +1,17 @@
+name: flight-delay
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - jupyterlab
+  - ipywidgets
+  - numpy
+  - pandas
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - pyarrow
+  - boto3
+  - pip
+  - pip:
+      - sagemaker
